@@ -29,6 +29,7 @@ if (process.argv.includes('--e5')) {
   parts.reduce((at, p) => (vectors.set(p, at), at + p.length), 0)
   const meaning = async (q: string) => cosine(vectors, Float32Array.from(await embed([questionInput(q)])))
   methods['Meaning search (E5) alone'] = async (q) => order(await meaning(q))
+  methods['Words and meaning together'] = async (q) => order(fuse(index.scores(q), await meaning(q)))
   methods['Words and meaning together, with synonyms'] = async (q) => order(fuse(index.scores(expand(q, synonyms)), await meaning(q)))
 }
 
@@ -41,7 +42,7 @@ for (const [name, method] of Object.entries(methods))
     const mrr = ranks.reduce((sum, r) => sum + (r && r <= 10 ? 1 / r : 0), 0) / asked.length
     const line = `| ${name} | ${part} (${asked.length}) | ${within(1)} | ${within(3)} | ${within(5)} | ${mrr.toFixed(3)} |`
     rows.push(line)
-    if (part === 'test') misses.push(`\n**${name}**\n`, ...asked.flatMap((q, i) => (ranks[i]! > 5 || !ranks[i] ? [`- ${q.question} (Article ${q.article}, found at ${ranks[i] || 'no'} position)`] : [])))
+    if (part === 'test') misses.push(`\n**${name}**\n`, ...asked.flatMap((q, i) => (ranks[i]! > 5 || !ranks[i] ? [`- ${q.question} (Article ${q.article}, the right article comes at place ${ranks[i] || 'none'})`] : [])))
   }
 
 const start = performance.now()
