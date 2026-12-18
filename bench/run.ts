@@ -57,6 +57,7 @@ ${passages.length} passages from the 220 articles of the 2019 Labor Code, and ev
 | --- | --- | ---: | ---: | ---: | ---: |
 ${rows.join('\n')}
 
+${embedTime ? 'The 8-bit model rounds a little differently from one processor to another, so rows with E5 move by a question or two between machines.\n' : ''}
 ## Speed
 
 Word search takes ${speed.toFixed(1)} ms a question.${embedTime ? ` Reading all passages with the model took ${(embedTime / 1000).toFixed(0)} s in Node on the machine that ran this; a browser is slower.` : ''}

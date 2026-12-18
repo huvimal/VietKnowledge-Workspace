@@ -23,7 +23,6 @@ sau sinh = nuôi con dưới 12 tháng tuổi
 sinh con = nghỉ thai sản
 đẻ = sinh con nghỉ thai sản
 cưới = kết hôn
-mất = chết
 ứng lương = tạm ứng tiền lương
 trừ lương = khấu trừ tiền lương
 phiếu lương = bảng kê trả lương
