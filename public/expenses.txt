@@ -1,0 +1,15 @@
+QUY TRÌNH CÔNG TÁC PHÍ VÀ HOÀN ỨNG, CÔNG TY SEN VIỆT (TÀI LIỆU MẪU)
+Tài liệu này là dữ liệu mẫu của ứng dụng. Các mức tiền không phải quy định thật.
+1. Duyệt chuyến công tác
+Trưởng nhóm duyệt chuyến công tác dưới 10 triệu đồng. Từ 10 triệu đồng trở lên cần thêm giám đốc khối duyệt.
+Gửi đề nghị trước ngày đi ít nhất 5 ngày làm việc, kèm lịch làm việc và chi phí dự kiến.
+2. Vé máy bay và khách sạn
+Nhân viên đặt vé hạng phổ thông. Khách sạn tối đa 1.200.000 đồng một đêm tại Hà Nội và TP. Hồ Chí Minh, 900.000 đồng một đêm tại nơi khác.
+3. Phụ cấp ăn uống
+Phụ cấp ăn uống là 250.000 đồng một ngày, không cần nộp hóa đơn. Ngày có tiệc tiếp khách do công ty trả thì không tính phụ cấp.
+4. Hoàn ứng
+Nộp hồ sơ hoàn ứng trong vòng 7 ngày làm việc sau khi kết thúc chuyến đi. Hồ sơ gồm bảng kê chi phí, hóa đơn điện tử và vé đi lại.
+Phòng kế toán chuyển khoản trong vòng 5 ngày làm việc kể từ khi nhận đủ hồ sơ.
+Khoản chi từ 200.000 đồng trở lên phải có hóa đơn. Mất hóa đơn thì làm giải trình có trưởng nhóm ký, tối đa 2 lần một năm.
+5. Đi lại trong thành phố
+Công ty trả tiền taxi và xe công nghệ khi đi gặp khách hàng hoặc về nhà sau 21:00 vì công việc. Ghi rõ điểm đến và lý do trên bảng kê.

@@ -1,0 +1,23 @@
+# Runs on the label "meaning": the benchmark and the browser test with the real language model.
+name: meaning
+on:
+  pull_request:
+    types: [labeled]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  model:
+    if: github.event_name == 'workflow_dispatch' || github.event.label.name == 'meaning'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with: {node-version: 22, cache: npm}
+      - run: npm ci
+      - run: npm run bench -- --e5
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test -g "meaning search"
+        env: {MODEL: "1"}

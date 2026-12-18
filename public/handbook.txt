@@ -1,0 +1,19 @@
+SỔ TAY NHÂN VIÊN, CÔNG TY SEN VIỆT (TÀI LIỆU MẪU)
+Tài liệu này là dữ liệu mẫu của ứng dụng. Công ty Sen Việt không có thật.
+1. Giờ làm việc
+Công ty làm việc từ 8:30 đến 17:30, thứ Hai đến thứ Sáu. Giờ nghỉ trưa từ 12:00 đến 13:00.
+Nhân viên có thể bắt đầu sớm hoặc muộn hơn tối đa 60 phút nếu báo trưởng nhóm trước ngày làm việc liền kề.
+2. Làm việc từ xa
+Mỗi nhân viên được làm việc từ xa tối đa 2 ngày một tuần sau khi hết thử việc. Ngày thứ Ba là ngày họp chung, mọi người có mặt tại văn phòng.
+Khi làm từ xa, nhân viên dùng máy tính do công ty cấp và bật mạng riêng ảo trong suốt giờ làm việc.
+3. Nghỉ phép
+Nhân viên xin nghỉ phép trên hệ thống nhân sự trước ít nhất 3 ngày làm việc. Nghỉ từ 5 ngày liên tiếp trở lên cần xin trước 2 tuần.
+Trường hợp ốm đột xuất, nhân viên nhắn trưởng nhóm trước 9:00 và bổ sung đơn trong vòng 2 ngày sau khi đi làm lại.
+4. Thiết bị làm việc
+Công ty cấp một máy tính xách tay và một màn hình rời. Làm mất hoặc hỏng thiết bị phải báo bộ phận IT trong vòng 24 giờ.
+Không cài phần mềm ngoài danh sách cho phép. Cần phần mềm khác thì gửi yêu cầu cho bộ phận IT, thời gian xử lý là 2 ngày làm việc.
+5. Mật khẩu và dữ liệu khách hàng
+Mật khẩu dài ít nhất 14 ký tự và không dùng lại ở nơi khác. Mọi tài khoản công việc đều bật xác thực hai lớp.
+Không gửi dữ liệu khách hàng qua email cá nhân hoặc ứng dụng nhắn tin cá nhân. Nghi ngờ lộ dữ liệu thì gọi đường dây an toàn thông tin ngay, kể cả ngoài giờ.
+6. Ngày đầu tiên đi làm
+Nhân viên mới có mặt lúc 9:00, nhận thẻ ra vào ở quầy lễ tân và gặp người hướng dẫn. Người hướng dẫn đồng hành trong 30 ngày đầu.
