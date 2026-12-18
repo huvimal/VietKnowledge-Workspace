@@ -65,11 +65,10 @@ test('meaning search runs in the browser', async ({ page }) => {
   test.setTimeout(900_000)
   page.on('console', (m) => { if (m.type() === 'error') console.log(m.text()) })
   await page.goto('/?lang=vi')
-  for (const name of ['Bộ luật Lao động 2019']) { await page.getByRole('button', { name }).click(); await page.getByRole('button', { name: 'Bỏ khỏi kệ' }).click() }
   const start = Date.now()
   await page.getByRole('button', { name: 'Bật', exact: true }).click()
   await expect(page.getByText('Đang dùng cả từ ngữ và nghĩa.')).toBeVisible({ timeout: 600_000 })
-  console.log(`ready after ${Date.now() - start} ms`)
+  console.log(`downloaded the model and read all sample documents in ${Math.round((Date.now() - start) / 1000)} s`)
   await ask(page, 'laptop bị rơi vỡ')
   await expect(page.locator('.hit').first()).toContainText('máy tính xách tay', { timeout: 60_000 })
   expect(outside.every((u) => /^https:\/\/([\w-]+\.)*(huggingface\.co|hf\.co)\//.test(u)), outside.join('\n')).toBe(true)
