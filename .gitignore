@@ -1,5 +1,11 @@
+node_modules/
+dist/
+.netlify/
+test-results/
+playwright-report/
 .venv/
 __pycache__/
+*.pyc
+private/
+python/reports/
 .env
-*.sqlite3*
-reports/
