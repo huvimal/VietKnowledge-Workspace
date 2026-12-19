@@ -1,89 +1,76 @@
-# VietKnowledge Workspace
+# VietKnowledge
 
-Local FastAPI prototype for authorized Vietnamese document retrieval. It
-combines username/password login, workspace membership, document ACLs, an
-indexing worker and source URLs pointing to immutable document revisions.
+Ask your own documents in everyday Vietnamese and get the exact passage, with its source. Everything runs in the browser: no server, no account, no API key, and your files are never uploaded.
 
-## Start on Windows
+![A question about a lost invoice, with the answering passage marked and opened in its document](docs/demo.png)
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe manage.py seed
-.\.venv\Scripts\python.exe manage.py worker --once
-.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 8506
+## What it does
+
+- Reads PDF, Word and text files, and keeps them in the browser's own database
+- Finds passages by words at once, and by meaning after one optional 118 MB download
+- Marks the sentence that fits best and opens the document at that place
+- Copies a passage together with its source and page
+- Works without a connection after the first visit
+- Lets you add your own synonyms, such as "tăng ca = làm thêm giờ"
+
+It opens with a sample set: Vietnam's 2019 Labor Code and two policies of an invented company.
+
+## Results
+
+I asked 60 everyday questions about the Labor Code, worded without the terms of the law, against 748 passages. These questions were not used to choose any setting.
+
+| Search | Right article in the top 5 | Right article first |
+| --- | ---: | ---: |
+| Words only | 63% | 38% |
+| Words, with synonyms | 83% | 53% |
+| Words and meaning, no synonyms | 78% | 58% |
+| **Words and meaning, with synonyms** | **93%** | **67%** |
+
+- With 60 questions the 95% interval of the last row is 84% to 97%. On the 40 questions used during development it found 87.5%, less than words with synonyms did.
+- The synonyms are written for labor law. For your own documents, expect the rows without synonyms until you add some.
+- A question takes under 1 ms by words. Reading all sample documents for meaning search took 94 s in Chromium on a GitHub runner, once.
+
+[Full report, with every missed question](reports/benchmark.md)
+
+## How it works
+
+```mermaid
+flowchart LR
+    F[PDF, Word, text] --> P[Passages with heading and page]
+    P --> W[Word index: BM25 on syllables and pairs]
+    P --> M[Meaning: multilingual E5 in a web worker]
+    Q[Question] --> S[Add synonyms] --> W
+    Q --> M
+    W --> R[Combine both rankings]
+    M --> R
+    R --> A[Passages, best sentence marked]
 ```
 
-Seed once on an empty database. Keep the generated demo passwords and document
-IDs locally. Open http://127.0.0.1:8506/docs. Use POST /login to obtain a token,
-then paste the token into **Authorize**. Sign out of the Swagger authorization
-dialog and enter the new token before switching users.
+- **It quotes and does not write.** There is no generated answer, so there is nothing to make up. You read the original passage.
+- **Syllable pairs stand in for a word splitter.** Most Vietnamese words have two syllables, so "hợp đồng" is matched as a pair without any dictionary.
+- **PDF text is rebuilt from glyph positions**, because many Vietnamese PDFs take accented letters from a second font and come out scrambled otherwise.
+- **The page's security policy allows one outside host**, Hugging Face, and only the optional model is fetched from it.
 
-| User | Workspace | Initially visible documents |
-| --- | --- | --- |
-| alice | ops | OPS shared and Alice's private OPS document |
-| an | ops | OPS shared |
-| bao | sales | Sales shared |
+## Limits
 
-## Verify retrieval and authorization
+- It cannot tell reliably when your documents hold no answer. I tried a threshold on shared words, but it also flagged 56 of 60 questions that the law does answer, so I left it out. The app only names the words that no document contains.
+- Scanned PDFs need text recognition first.
+- Documents stay in one browser. Clearing its site data removes them.
+- The sample law is the 2019 text and is not legal advice.
 
-In POST /workspaces/{workspace}/ask, use `ops` and:
+## Run it
 
-```json
-{"question":"Lịch trực","generate":false}
+Needs Node 22:
+
+```bash
+npm install
+npm run dev
 ```
 
-Alice sees both OPS documents. An sees only the shared OPS document. Bao
-gets an empty result in OPS and sees the Sales document when workspace is
-sales. Try GET /workspaces/{workspace}/documents/{doc_id}/versions/{version}
-with Alice's private document ID. An gets 404 before the owner grants access.
-Open PUT /workspaces/{workspace}/documents/{doc_id}/grant with Alice's token
-and send `{"username":"an","allow":true}`. After switching to An, repeat the
-search and direct read. Revoke with `allow:false` as Alice and check again.
-Grants apply only to existing members of the document's workspace.
+Checks: `npm test` for the engine, `npm run bench` for word search, `npm run bench -- --e5` to include the model, and `npm run build && npm run e2e` for the app in a real browser.
 
-## Verify document versioning
+The site is static. To publish it on GitHub Pages, open Settings > Pages and set Source to GitHub Actions. `netlify.toml` is ready for Netlify.
 
-As Alice, call POST /workspaces/ops/documents/{doc_id}/versions using the
-shared OPS document ID and `{"title":"Lịch trực OPS","body":"Lịch trực OPS bắt đầu lúc 10:00 vào thứ Hai."}`.
-The API returns version 2 pending. Search still returns version 1 until the
-worker indexes the update. In another terminal in the same folder:
+## The earlier version
 
-```powershell
-.\.venv\Scripts\python.exe manage.py worker --once
-```
-
-Repeat the search. It now returns version 2. An authorized user can still
-read the version 1 source URL. A private document's current permissions also
-apply to its older versions.
-
-## Optional answer generation
-
-Set GROQ_API_KEY in the terminal before starting the API, and set
-`"generate":true` in /ask. Groq receives only the question and excerpts that
-passed authorization for that request. Test with fictional text. The app
-checks that citations point to an exact quote in the supplied excerpts.
-Quote validation does not establish that the quote supports the answer.
-
-## Run verification
-
-```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-```
-
-Tests use temporary databases. They cover cross-workspace isolation, private
-documents and revocation, active-index version changes, and authorized
-excerpts passed to a mocked generator.
-
-## Scope and next milestone
-
-SQLite stores the documents, opaque expiring sessions and durable indexing
-jobs. The worker uses one short transaction to switch the index and mark the
-job done. Pending jobs remain available if that transaction rolls back.
-Retrieval is a Vietnamese-aware keyword baseline, with a fixed scan cap of
-200 authorized matches. This demo accepts text in JSON, without PDF ingestion.
-
-Keep the prototype on localhost. It has no production login rate limiting,
-user administration, public deployment or semantic search. The next milestone
-is a staging deployment with PostgreSQL, a worker service, and an evaluation
-dataset for retrieval quality and access control.
+[`python/`](python) holds the FastAPI prototype with user accounts, workspaces and document permissions.

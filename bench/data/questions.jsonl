@@ -1,0 +1,120 @@
+{"id": "q001", "question": "Ký hợp đồng có thời hạn thì tối đa được bao lâu?", "article": 20, "split": "test"}
+{"id": "q002", "question": "Hợp đồng của tôi hết hạn hơn một tháng rồi mà vẫn đi làm, công ty không ký lại thì sao?", "article": 20, "split": "test"}
+{"id": "q003", "question": "Công ty cứ ký hợp đồng 1 năm nhiều lần liên tiếp có được không?", "article": 20, "split": "test"}
+{"id": "q004", "question": "Làm việc thời vụ vài tuần có phải thử việc không?", "article": 24, "split": "test"}
+{"id": "q005", "question": "Tôi tốt nghiệp đại học, vào làm kế toán thì thử việc tối đa mấy tháng?", "article": 25, "split": "dev"}
+{"id": "q006", "question": "Làm lao động phổ thông thì phải thử việc bao nhiêu ngày?", "article": 25, "split": "test"}
+{"id": "q007", "question": "Vị trí giám đốc công ty thì được thử việc tối đa bao lâu?", "article": 25, "split": "dev"}
+{"id": "q008", "question": "Lương lúc thử việc được trả bao nhiêu phần trăm?", "article": 26, "split": "dev"}
+{"id": "q009", "question": "Đang thử việc mà muốn nghỉ ngang thì có phải đền tiền không?", "article": 27, "split": "test"}
+{"id": "q010", "question": "Công ty đòi giữ bằng đại học gốc của tôi khi ký hợp đồng có đúng luật không?", "article": 17, "split": "dev"}
+{"id": "q011", "question": "Nơi tuyển dụng bắt đặt cọc tiền trước khi vào làm thì có hợp pháp không?", "article": 17, "split": "test"}
+{"id": "q012", "question": "Tôi đi làm cùng lúc cho hai công ty có được không?", "article": 19, "split": "test"}
+{"id": "q013", "question": "Có thể dùng phụ lục để gia hạn hợp đồng không?", "article": 22, "split": "test"}
+{"id": "q014", "question": "Khi nào thì thỏa thuận làm việc bằng lời nói được chấp nhận?", "article": 14, "split": "dev"}
+{"id": "q015", "question": "Hợp đồng ký điện tử có giá trị như bản giấy không?", "article": 14, "split": "dev"}
+{"id": "q016", "question": "Công ty ghi là hợp đồng cộng tác viên nhưng trả lương và quản lý tôi như nhân viên thì tính là gì?", "article": 13, "split": "test"}
+{"id": "q017", "question": "Sếp điều tôi sang làm bộ phận khác thì tối đa được bao nhiêu ngày trong năm?", "article": 29, "split": "dev"}
+{"id": "q018", "question": "Bị điều sang việc khác lương thấp hơn thì có được giữ lương cũ không?", "article": 29, "split": "dev"}
+{"id": "q019", "question": "Tôi nhận giấy gọi đi lính thì hợp đồng với công ty xử lý ra sao?", "article": 30, "split": "dev"}
+{"id": "q020", "question": "Đi bộ đội về thì bao lâu phải có mặt lại ở công ty cũ?", "article": 31, "split": "test"}
+{"id": "q021", "question": "Nhân viên part-time có được hưởng quyền lợi như người làm toàn thời gian không?", "article": 32, "split": "dev"}
+{"id": "q022", "question": "Tôi ký hợp đồng vô thời hạn, muốn xin nghỉ thì phải báo trước bao lâu?", "article": 35, "split": "test"}
+{"id": "q023", "question": "Hợp đồng 2 năm, muốn nghỉ giữa chừng thì cần báo công ty trước mấy ngày?", "article": 35, "split": "test"}
+{"id": "q024", "question": "Công ty trả lương trễ liên tục, tôi nghỉ luôn không báo trước được không?", "article": 35, "split": "test"}
+{"id": "q025", "question": "Tôi bị đồng nghiệp sàm sỡ ở chỗ làm, có thể nghỉ ngay lập tức không?", "article": 35, "split": "dev"}
+{"id": "q026", "question": "Nhân viên ốm nằm viện dài ngày thì khi nào công ty mới được cho nghỉ việc?", "article": 36, "split": "test"}
+{"id": "q027", "question": "Nhân viên tự dưng không đi làm cả tuần thì công ty có được đơn phương cắt hợp đồng không?", "article": 36, "split": "dev"}
+{"id": "q028", "question": "Công ty có được cho tôi thôi việc khi tôi đang có bầu không?", "article": 37, "split": "test"}
+{"id": "q029", "question": "Tôi đã nộp đơn xin nghỉ nhưng giờ đổi ý muốn ở lại thì làm thế nào?", "article": 38, "split": "test"}
+{"id": "q030", "question": "Nghỉ việc không báo trước thì tôi phải đền cho công ty bao nhiêu?", "article": 40, "split": "dev"}
+{"id": "q031", "question": "Bị cho nghỉ việc trái luật thì tôi được bồi thường những gì?", "article": 41, "split": "test"}
+{"id": "q032", "question": "Làm lâu năm rồi xin thôi việc thì mỗi năm được trợ cấp bao nhiêu?", "article": 46, "split": "test"}
+{"id": "q033", "question": "Tiền trợ cấp khi thôi việc tính theo mức lương nào?", "article": 46, "split": "dev"}
+{"id": "q034", "question": "Công ty cắt giảm nhân sự do tái cơ cấu thì tôi được nhận bao nhiêu tiền?", "article": 47, "split": "test"}
+{"id": "q035", "question": "Nghỉ việc rồi thì bao lâu công ty phải thanh toán hết tiền cho tôi?", "article": 48, "split": "test"}
+{"id": "q036", "question": "Công ty không chịu chốt sổ bảo hiểm khi tôi nghỉ việc, luật quy định thế nào?", "article": 48, "split": "test"}
+{"id": "q037", "question": "Doanh nghiệp phá sản thì lương của nhân viên có được trả trước không?", "article": 48, "split": "test"}
+{"id": "q038", "question": "Công ty tuyển vào học nghề rồi bắt đóng tiền học có đúng không?", "article": 61, "split": "test"}
+{"id": "q039", "question": "Thời gian tập nghề tại công ty tối đa là bao lâu?", "article": 61, "split": "dev"}
+{"id": "q040", "question": "Công ty bỏ tiền cho tôi đi học nước ngoài thì hai bên phải ký giấy tờ gì?", "article": 62, "split": "dev"}
+{"id": "q041", "question": "Lương tối thiểu được chia theo tiêu chí nào?", "article": 91, "split": "dev"}
+{"id": "q042", "question": "Công ty bắt nhân viên mua hàng của công ty trừ vào lương có được không?", "article": 94, "split": "test"}
+{"id": "q043", "question": "Tôi nhờ vợ đi nhận lương hộ có được không?", "article": 94, "split": "test"}
+{"id": "q044", "question": "Công ty có bắt buộc phải đưa phiếu lương chi tiết mỗi tháng không?", "article": 95, "split": "test"}
+{"id": "q045", "question": "Chuyên gia nước ngoài có được nhận lương bằng đô la không?", "article": 95, "split": "dev"}
+{"id": "q046", "question": "Trả lương qua ngân hàng thì ai chịu phí chuyển tiền?", "article": 96, "split": "test"}
+{"id": "q047", "question": "Công ty gặp khó khăn bất khả kháng thì được nợ lương tối đa bao lâu?", "article": 97, "split": "test"}
+{"id": "q048", "question": "Đi làm thêm vào chủ nhật được trả gấp mấy lần lương?", "article": 98, "split": "test"}
+{"id": "q049", "question": "Đi làm ngày Tết thì được tính lương thế nào?", "article": 98, "split": "test"}
+{"id": "q050", "question": "Làm ca đêm được cộng thêm bao nhiêu phần trăm lương?", "article": 98, "split": "test"}
+{"id": "q051", "question": "Nhà máy dừng hoạt động do lỗi của công ty thì công nhân có được trả lương không?", "article": 99, "split": "test"}
+{"id": "q052", "question": "Cúp điện cả khu công nghiệp phải nghỉ làm thì lương tính ra sao?", "article": 99, "split": "test"}
+{"id": "q053", "question": "Ứng lương trước có bị tính lãi không?", "article": 101, "split": "dev"}
+{"id": "q054", "question": "Mỗi tháng công ty được trừ lương tối đa bao nhiêu phần trăm?", "article": 102, "split": "dev"}
+{"id": "q055", "question": "Thưởng Tết do ai quyết định và có phải công khai không?", "article": 104, "split": "test"}
+{"id": "q056", "question": "Một tuần làm việc tối đa bao nhiêu tiếng?", "article": 105, "split": "dev"}
+{"id": "q057", "question": "Từ mấy giờ thì được tính là làm đêm?", "article": 106, "split": "dev"}
+{"id": "q058", "question": "Một tháng được tăng ca tối đa bao nhiêu tiếng?", "article": 107, "split": "test"}
+{"id": "q059", "question": "Công ty ép tăng ca, tôi từ chối được không?", "article": 107, "split": "test"}
+{"id": "q060", "question": "Ngành may mặc được tăng ca tối đa mấy trăm giờ một năm?", "article": 107, "split": "dev"}
+{"id": "q061", "question": "Trường hợp nào nhân viên buộc phải làm thêm giờ mà không được từ chối?", "article": 108, "split": "dev"}
+{"id": "q062", "question": "Làm 8 tiếng một ngày thì được nghỉ trưa bao lâu?", "article": 109, "split": "test"}
+{"id": "q063", "question": "Vừa tan ca tối, sáng sớm hôm sau đã phải vào ca khác có đúng luật không?", "article": 110, "split": "dev"}
+{"id": "q064", "question": "Mỗi tuần bắt buộc phải được nghỉ mấy ngày?", "article": 111, "split": "dev"}
+{"id": "q065", "question": "Ngày lễ rơi vào chủ nhật thì có được nghỉ bù không?", "article": 111, "split": "dev"}
+{"id": "q066", "question": "Tết Nguyên đán được nghỉ mấy ngày?", "article": 112, "split": "test"}
+{"id": "q067", "question": "Dịp 2/9 được nghỉ bao nhiêu ngày?", "article": 112, "split": "test"}
+{"id": "q068", "question": "Nhân viên người nước ngoài ở Việt Nam có được nghỉ thêm ngày lễ của nước họ không?", "article": 112, "split": "dev"}
+{"id": "q069", "question": "Một năm được bao nhiêu ngày phép?", "article": 113, "split": "test"}
+{"id": "q070", "question": "Mới làm được 5 tháng thì có ngày phép không?", "article": 113, "split": "test"}
+{"id": "q071", "question": "Nghỉ việc mà còn dư phép năm thì có được trả tiền không?", "article": 113, "split": "dev"}
+{"id": "q072", "question": "Có thể dồn phép mấy năm để nghỉ một lần không?", "article": 113, "split": "test"}
+{"id": "q073", "question": "Làm lâu năm thì được cộng thêm ngày phép như thế nào?", "article": 114, "split": "test"}
+{"id": "q074", "question": "Tôi cưới vợ thì được nghỉ mấy ngày có lương?", "article": 115, "split": "dev"}
+{"id": "q075", "question": "Bố tôi mất, tôi được nghỉ bao nhiêu ngày mà vẫn có lương?", "article": 115, "split": "test"}
+{"id": "q076", "question": "Ông ngoại mất thì được nghỉ mấy hôm?", "article": 115, "split": "test"}
+{"id": "q077", "question": "Công ty nhỏ bao nhiêu người thì phải có nội quy bằng văn bản?", "article": 118, "split": "dev"}
+{"id": "q078", "question": "Ban hành nội quy xong thì trong bao lâu phải đi đăng ký?", "article": 119, "split": "dev"}
+{"id": "q079", "question": "Nhân viên đang nằm viện thì công ty có được kỷ luật không?", "article": 122, "split": "dev"}
+{"id": "q080", "question": "Lỗi vi phạm từ lâu rồi thì sau bao lâu công ty hết quyền kỷ luật?", "article": 123, "split": "test"}
+{"id": "q081", "question": "Công ty có thể áp dụng những mức kỷ luật nào với nhân viên?", "article": 124, "split": "dev"}
+{"id": "q082", "question": "Ăn cắp đồ của công ty có bị đuổi việc không?", "article": 125, "split": "test"}
+{"id": "q083", "question": "Tự ý nghỉ không phép mấy ngày thì bị đuổi việc?", "article": 125, "split": "dev"}
+{"id": "q084", "question": "Bị khiển trách thì bao lâu được xóa?", "article": 126, "split": "test"}
+{"id": "q085", "question": "Đi trễ bị công ty phạt tiền trừ vào lương có đúng luật không?", "article": 127, "split": "dev"}
+{"id": "q086", "question": "Công ty bắt tôi tạm ngưng làm việc để điều tra thì tối đa bao lâu?", "article": 128, "split": "test"}
+{"id": "q087", "question": "Trong lúc bị đình chỉ công tác tôi có được nhận lương không?", "article": 128, "split": "test"}
+{"id": "q088", "question": "Lỡ làm hỏng máy của công ty thì phải đền tối đa bao nhiêu?", "article": 129, "split": "test"}
+{"id": "q089", "question": "Tôi thấy bị kỷ luật oan thì làm gì?", "article": 131, "split": "test"}
+{"id": "q090", "question": "Bầu mấy tháng thì không phải làm ca đêm nữa?", "article": 137, "split": "test"}
+{"id": "q091", "question": "Đi làm lại sau sinh có được về sớm để cho con bú không?", "article": 137, "split": "test"}
+{"id": "q092", "question": "Sinh con đầu lòng được nghỉ bao lâu?", "article": 139, "split": "test"}
+{"id": "q093", "question": "Đẻ sinh đôi thì được nghỉ thêm bao nhiêu?", "article": 139, "split": "dev"}
+{"id": "q094", "question": "Nghỉ sinh xong quay lại mà công ty đã tuyển người thay thì sao?", "article": 140, "split": "dev"}
+{"id": "q095", "question": "Nhân viên 16 tuổi thì được làm tối đa bao nhiêu giờ một tuần?", "article": 146, "split": "test"}
+{"id": "q096", "question": "Work permit của người nước ngoài có hiệu lực mấy năm?", "article": 155, "split": "test"}
+{"id": "q097", "question": "Thuê osin muốn cho nghỉ thì phải báo trước bao lâu?", "article": 162, "split": "dev"}
+{"id": "q098", "question": "Đàn ông bao nhiêu tuổi thì được về hưu?", "article": 169, "split": "test"}
+{"id": "q099", "question": "Bị công ty xâm phạm quyền lợi thì trong thời gian nào tôi còn kiện ra tòa được?", "article": 190, "split": "dev"}
+{"id": "q100", "question": "Tham gia đình công có được trả lương không?", "article": 207, "split": "test"}
+{"id": "q101", "question": "Rút bảo hiểm xã hội một lần cần những giấy tờ gì?", "article": null, "split": "dev"}
+{"id": "q102", "question": "Mức lương tối thiểu vùng 1 hiện nay là bao nhiêu tiền?", "article": null, "split": "test"}
+{"id": "q103", "question": "Thuế thu nhập cá nhân tính theo mấy bậc?", "article": null, "split": "test"}
+{"id": "q104", "question": "Trợ cấp thất nghiệp được nhận mấy tháng?", "article": null, "split": "dev"}
+{"id": "q105", "question": "Thủ tục ly hôn đơn phương gồm những bước nào?", "article": null, "split": "test"}
+{"id": "q106", "question": "Vượt đèn đỏ bằng xe máy bị phạt bao nhiêu tiền?", "article": null, "split": "test"}
+{"id": "q107", "question": "Làm sao để đăng ký thành lập công ty TNHH?", "article": null, "split": "dev"}
+{"id": "q108", "question": "Sang tên sổ đỏ cho con cần nộp những loại phí nào?", "article": null, "split": "test"}
+{"id": "q109", "question": "Mức đóng bảo hiểm y tế cho sinh viên là bao nhiêu?", "article": null, "split": "test"}
+{"id": "q110", "question": "Visa du lịch Nhật Bản cần chuẩn bị hồ sơ gì?", "article": null, "split": "test"}
+{"id": "q111", "question": "Cách nấu phở bò tại nhà?", "article": null, "split": "test"}
+{"id": "q112", "question": "Thời tiết Đà Lạt tháng 12 thế nào?", "article": null, "split": "dev"}
+{"id": "q113", "question": "Lãi suất vay mua nhà của ngân hàng hiện nay là bao nhiêu?", "article": null, "split": "dev"}
+{"id": "q114", "question": "Người thuê nhà có được đơn phương trả phòng trước hạn không?", "article": null, "split": "dev"}
+{"id": "q115", "question": "Khai sinh cho con trễ hạn bị phạt bao nhiêu?", "article": null, "split": "dev"}
+{"id": "q116", "question": "Lương hưu hằng tháng được tính theo công thức nào?", "article": null, "split": "test"}
+{"id": "q117", "question": "Công chức nhà nước được nâng lương sau mấy năm?", "article": null, "split": "dev"}
+{"id": "q118", "question": "Cách viết CV xin việc cho người mới ra trường?", "article": null, "split": "test"}
+{"id": "q119", "question": "Mua hàng online bị lừa thì tố cáo ở đâu?", "article": null, "split": "test"}
+{"id": "q120", "question": "Học phí Đại học Văn Lang một năm bao nhiêu?", "article": null, "split": "test"}
